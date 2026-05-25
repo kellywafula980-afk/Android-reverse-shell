@@ -1,0 +1,168 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:2:1-48:12
+INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:2:1-48:12
+INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:2:1-48:12
+INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:2:1-48:12
+MERGED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/kelly/.gradle/caches/transforms-3/64c2e087164583eab9cad5ac57bc139d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] /home/kelly/.gradle/caches/transforms-3/439b5a22f8bc215e430bc9d839a657d0/transformed/lifecycle-runtime-2.3.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /home/kelly/.gradle/caches/transforms-3/6c72948a91a42bcf69a40756ccf91ef7/transformed/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/kelly/.gradle/caches/transforms-3/b02c22c4fa0dd3a174542718e64ee1a1/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:4:22-64
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:5:5-81
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:5:22-78
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:6:5-68
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:6:22-65
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:7:22-74
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:8:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:9:22-78
+uses-permission#android.permission.READ_CONTACTS
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:10:5-72
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:10:22-69
+uses-permission#android.permission.READ_SMS
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:11:5-67
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:11:22-64
+uses-permission#android.permission.SEND_SMS
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:12:5-67
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:12:22-64
+uses-permission#android.permission.CAMERA
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:13:5-65
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:13:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:14:5-71
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:14:22-68
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:15:5-81
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:15:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:16:5-80
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:16:22-77
+application
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:18:5-47:19
+INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:18:5-47:19
+MERGED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/kelly/.gradle/caches/transforms-3/64c2e087164583eab9cad5ac57bc139d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/kelly/.gradle/caches/transforms-3/64c2e087164583eab9cad5ac57bc139d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:20:9-31
+	android:allowBackup
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:19:9-36
+	android:theme
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:21:9-55
+activity#com.revshell.MainActivity
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:23:9-31:20
+	android:exported
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:26:13-59
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:24:13-53
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:27:13-30:29
+action#android.intent.action.MAIN
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:28:17-69
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:28:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:29:17-77
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:29:27-74
+service#com.revshell.C2Service
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:33:9-37:56
+	android:enabled
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:35:13-35
+	android:exported
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:36:13-36
+	android:foregroundServiceType
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:37:13-53
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:34:13-50
+receiver#com.revshell.BootReceiver
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:39:9-46:20
+	android:enabled
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:42:13-36
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:40:13-53
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:43:13-45:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:44:17-79
+	android:name
+		ADDED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:44:25-76
+uses-sdk
+INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+MERGED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/kelly/.gradle/caches/transforms-3/64c2e087164583eab9cad5ac57bc139d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/kelly/.gradle/caches/transforms-3/64c2e087164583eab9cad5ac57bc139d/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] /home/kelly/.gradle/caches/transforms-3/439b5a22f8bc215e430bc9d839a657d0/transformed/lifecycle-runtime-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.3.1] /home/kelly/.gradle/caches/transforms-3/439b5a22f8bc215e430bc9d839a657d0/transformed/lifecycle-runtime-2.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /home/kelly/.gradle/caches/transforms-3/6c72948a91a42bcf69a40756ccf91ef7/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /home/kelly/.gradle/caches/transforms-3/6c72948a91a42bcf69a40756ccf91ef7/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/kelly/.gradle/caches/transforms-3/b02c22c4fa0dd3a174542718e64ee1a1/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/kelly/.gradle/caches/transforms-3/b02c22c4fa0dd3a174542718e64ee1a1/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+permission#com.revshell.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+uses-permission#com.revshell.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:26:22-94

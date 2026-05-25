@@ -1,0 +1,122 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.revshell"
+4    android:versionCode="4"
+5    android:versionName="4.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:4:5-67
+11-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+12-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:5:5-81
+12-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:5:22-78
+13    <uses-permission android:name="android.permission.WAKE_LOCK" />
+13-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:6:5-68
+13-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:6:22-65
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:7:5-77
+14-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:7:22-74
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:8:5-79
+15-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:8:22-76
+16    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+16-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:9:5-81
+16-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:9:22-78
+17    <uses-permission android:name="android.permission.READ_CONTACTS" />
+17-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:10:5-72
+17-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:10:22-69
+18    <uses-permission android:name="android.permission.READ_SMS" />
+18-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:11:5-67
+18-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:11:22-64
+19    <uses-permission android:name="android.permission.SEND_SMS" />
+19-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:12:5-67
+19-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:12:22-64
+20    <uses-permission android:name="android.permission.CAMERA" />
+20-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:13:5-65
+20-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:13:22-62
+21    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+21-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:14:5-71
+21-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:14:22-68
+22    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+22-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:15:5-81
+22-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:15:22-78
+23    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+23-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:16:5-80
+23-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:16:22-77
+24
+25    <permission
+25-->[androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+26        android:name="com.revshell.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+26-->[androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+27        android:protectionLevel="signature" />
+27-->[androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+28
+29    <uses-permission android:name="com.revshell.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+29-->[androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+29-->[androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+30
+31    <application
+31-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:18:5-47:19
+32        android:allowBackup="false"
+32-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:19:9-36
+33        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+33-->[androidx.core:core:1.9.0] /home/kelly/.gradle/caches/transforms-3/543740e42155bb89dcbd6bdda0f43b68/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+34        android:debuggable="true"
+35        android:extractNativeLibs="true"
+36        android:label="System"
+36-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:20:9-31
+37        android:theme="@android:style/Theme.NoDisplay" >
+37-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:21:9-55
+38        <activity
+38-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:23:9-31:20
+39            android:name="com.revshell.MainActivity"
+39-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:24:13-53
+40            android:exported="true"
+40-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:25:13-36
+41            android:theme="@android:style/Theme.NoDisplay" >
+41-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:26:13-59
+42            <intent-filter>
+42-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:27:13-30:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:28:17-69
+43-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:28:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:29:17-77
+45-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:29:27-74
+46            </intent-filter>
+47        </activity>
+48
+49        <service
+49-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:33:9-37:56
+50            android:name="com.revshell.C2Service"
+50-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:34:13-50
+51            android:enabled="true"
+51-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:35:13-35
+52            android:exported="true"
+52-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:36:13-36
+53            android:foregroundServiceType="dataSync" />
+53-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:37:13-53
+54
+55        <receiver
+55-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:39:9-46:20
+56            android:name="com.revshell.BootReceiver"
+56-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:40:13-53
+57            android:enabled="true"
+57-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:41:13-35
+58            android:exported="true" >
+58-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:42:13-36
+59            <intent-filter>
+59-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:43:13-45:29
+60                <action android:name="android.intent.action.BOOT_COMPLETED" />
+60-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:44:17-79
+60-->/home/kelly/Downloads/AndroidReverseShell/app/src/main/AndroidManifest.xml:44:25-76
+61            </intent-filter>
+62        </receiver>
+63    </application>
+64
+65</manifest>
